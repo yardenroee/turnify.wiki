@@ -1,7 +1,7 @@
 # Turnify Design Documents
 ***
 [Turnify Live](turnify.herokuapp.com)
-* MVP list
+[MVP List](https://github.com/yardenroee/turnify/wiki/MVP-List)
 * Schema
 * Sample State
 * Frontend routes and components
