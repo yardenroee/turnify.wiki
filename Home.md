@@ -3,4 +3,6 @@
 [Turnify Live](turnify.herokuapp.com)
 * MVP list
 * Schema
-[idk](idk.com)
+* Sample State
+* Frontend routes and components
+* Backend routes
