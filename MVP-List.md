@@ -1,5 +1,5 @@
 # MVP List
-Turnify is a music application that allows users create/edit/follow playlists, search for songs, and follow other users who use the app. The name is obviously hilarious because it has turn in it which we all know means to @~.turn.up.~@.
+Turnify is a music application that allows users create/edit/follow playlists, search for songs, and follow other users who use the app. The name is obviously hilarious because it has turn in it which we all know means to $@~!.TuRn.uP.!~@$
 
 ## 1. New account creation, login, and guest/demo login (04/04/2018, 2 days)
 * Users can sign up, sign in, log out
