@@ -4,7 +4,7 @@ Turnify is a music application that allows users create/edit/follow playlists, s
 ## 1. New account creation, login, and guest/demo login (04/04/2018, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in (creating songs/playlists)
 ## 2. Song/Playlist CRUD (04/06/2018, 2 days)
 * Logged in users can create Songs/Playlists
 * Users can view a list Songs/Playlists
