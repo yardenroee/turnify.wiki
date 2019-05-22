@@ -1,6 +1,6 @@
 # Database Schema
 
-# `users`
+## `users`
 |  column name |   data type    |    details    |
 | :---         |     :---:      |          :--- |
 | id   | integer     | not null, primary key    |
@@ -16,7 +16,7 @@
 * index on `session_token, unique: true`
 
 
-# `albums`
+## `albums`
 |  column name |   data type    |    details    |
 | :---         |     :---:      |          :--- |
 | id   | integer     | not null, primary key    |
@@ -28,7 +28,7 @@
 
 * index on `artist_id`
 
-# `artists`
+## `artists`
 |  column name |   data type    |    details    |
 | :---         |     :---:      |          :--- |
 | id   | integer     | not null, primary key    |
@@ -37,7 +37,7 @@
 | created_at     | datetime       | not null     |
 | updated_at     | datetime       | not null     |
 
-# `songs`
+## `songs`
 |  column name |   data type    |    details    |
 | :---         |     :---:      |          :--- |
 | id   | integer     | not null, primary key    |
@@ -51,7 +51,7 @@
 * index on `album_id`
 * index on `artist_id`
 
-# `playlists`
+## `playlists`
 |  column name |   data type    |    details    |
 | :---         |     :---:      |          :--- |
 | id   | integer     | not null, primary key    |
@@ -63,7 +63,7 @@
 * `user_id` references `users`
 * index on `user_id`
 
-# `playlist_songs`
+## `playlist_songs`
 |  column name |   data type    |    details    |
 | :---         |     :---:      |          :--- |
 | id   | integer     | not null, primary key    |
@@ -79,7 +79,7 @@
 * index on `playlist_id`
 
 
-# `follows`
+## `follows`
 |  column name |   data type    |    details    |
 | :---         |     :---:      |          :--- |
 | id   | integer     | not null, primary key    |
