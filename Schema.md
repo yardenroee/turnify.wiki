@@ -81,7 +81,7 @@
 
 # `follows`
 |  column name |   data type    |    details    |
-| :---         |     :---:      |          ---: |
+| :---         |     :---:      |          :--- |
 | id   | integer     | not null, primary key    |
 | follower_id   | integer     | not null, foreign_key, indexed    |
 | followed_id  | integer     | not null, foreign_key, indexed    |
