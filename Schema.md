@@ -1,6 +1,6 @@
 # Database Schema
 
-# users
+# `users`
 |  column name |   data type    |    details    |
 | :---         |     :---:      |          :--- |
 | id   | integer     | not null, primary key    |
@@ -16,7 +16,7 @@
 * index on `session_token, unique: true`
 
 
-# albums
+# `albums`
 |  column name |   data type    |    details    |
 | :---         |     :---:      |          :--- |
 | id   | integer     | not null, primary key    |
@@ -28,7 +28,7 @@
 
 * index on `artist_id`
 
-# artists
+# `artists`
 |  column name |   data type    |    details    |
 | :---         |     :---:      |          :--- |
 | id   | integer     | not null, primary key    |
@@ -37,7 +37,7 @@
 | created_at     | datetime       | not null     |
 | updated_at     | datetime       | not null     |
 
-# songs
+# `songs`
 |  column name |   data type    |    details    |
 | :---         |     :---:      |          :--- |
 | id   | integer     | not null, primary key    |
@@ -51,20 +51,44 @@
 * index on `album_id`
 * index on `artist_id`
 
-# playlists
+# `playlists`
 |  column name |   data type    |    details    |
-| :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+| :---         |     :---:      |          :--- |
+| id   | integer     | not null, primary key    |
+| user_id   | integer     | not null, foreign_key, indexed    |
+| title     | string       | not null     |
+| created_at     | datetime       | not null     |
+| updated_at     | datetime       | not null     |
 
-# playlist_songs
-|  column name |   data type    |    details    |
-| :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+* `user_id` references `users`
+* index on `user_id`
 
-# follows
+# `playlist_songs`
+|  column name |   data type    |    details    |
+| :---         |     :---:      |          :--- |
+| id   | integer     | not null, primary key    |
+| song_id   | integer     | not null, foreign_key, indexed    |
+| playlist_id   | integer     | not null, foreign_key, indexed    |
+| title     | string       | not null     |
+| created_at     | datetime       | not null     |
+| updated_at     | datetime       | not null     |
+
+* `song_id` references `songs`
+* `playlist_id` references `playlists`
+* index on `song_id`
+* index on `playlist_id`
+
+
+# `follows`
 |  column name |   data type    |    details    |
 | :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+| id   | integer     | not null, primary key    |
+| follower_id   | integer     | not null, foreign_key, indexed    |
+| followed_id  | integer     | not null, foreign_key, indexed    |
+| created_at     | datetime       | not null     |
+| updated_at     | datetime       | not null     |
+
+* `followed_id` references `songs`
+* `follower_id` references `playlists`
+* index on `song_id`
+* index on `playlist_id`
