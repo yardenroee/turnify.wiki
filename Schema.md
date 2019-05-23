@@ -87,7 +87,7 @@
 | created_at     | datetime       | not null     |
 | updated_at     | datetime       | not null     |
 
-* `followed_id` references `songs`
-* `follower_id` references `playlists`
-* index on `song_id`
-* index on `playlist_id`
+* `followed_id` references `users`
+* `follower_id` references `users`
+* `follows` belongs to a `user`
+* `follower_id` belongs to a `user`
