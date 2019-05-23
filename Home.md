@@ -3,6 +3,6 @@
 [Turnify Live](turnify.herokuapp.com)
 * [MVP List](https://github.com/yardenroee/turnify/wiki/MVP-List)
 * [Schema](https://github.com/yardenroee/turnify/wiki/Schema)
-* Sample State
+* [Sample State](https://github.com/yardenroee/turnify/wiki/Sample-Schema)
 * Frontend routes and components
 * Backend routes
