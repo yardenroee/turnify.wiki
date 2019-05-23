@@ -1,21 +1,20 @@
-{
   entities: {
     playlists: {
       1: {
         id: 1,
-        title: "Shower Songs!",
+        title: "Chill Vybz",
         user_id: 11,
         songIds: [1, 2]
       },
       2: {
         id: 2,
-        title: "Workout Songs",
+        title: "GIT FIT SIS",
         user_id: 25,
         songIds: [3, 4, 5]
       },
       3: {
         id: 3,
-        title: "EveryDay Its Lit Bro",
+        title: "I Came to Slay",
         user_id: 11,
         songIds: [6]
       }
@@ -24,18 +23,18 @@
     albums: {
       5: {
         id: 1,
-        title: "Reputation",
+        title: "The Bastard Tape Vol.1",
         artist_id: 11,
-        release_year: 2017,
-        image_url: https://en.wikipedia.org/wiki/Reputation_(Taylor_Swift_album)#/media/File:Taylor_Swift_-_Reputation.png
+        release_year: 2019,
+        image_url: https://i1.sndcdn.com/artworks-000463279515-h5czrd-t500x500.jpg
       },
 
       8: {
-        id: 1,
-        title: "Divde",
+        id: 2,
+        title: "Hot Rats",
         artist_id: 12,
-        release_year: 2017,
-        image_url: https: //upload.wikimedia.org/wikipedia/en/4/45/Divide_cover.png
+        release_year: 1963,
+        image_url: https://cps-static.rovicorp.com/3/JPG_500/MI0002/011/MI0002011144.jpg?partner=allrovi.com
       },
     },
 
@@ -44,14 +43,14 @@
         id: 1,
         album_id: 5,
         artist_id: 4,
-        title: 'Love Story',
+        title: 'Flabbergasted',
         length: 3:43,
       },
       4: {
         id: 3,
         album_id: 6,
         artist_id: 8,
-        title: 'Castle on a Hill',
+        title: 'Peaches En Regalia',
         length: 3:45,
       },
     },
@@ -59,16 +58,16 @@
     users: {
       11: {
         id: 11,
-        username: "david",
+        username: "Yarden",
         authoredPlaylists: [1, 3],
         img_url: 'will put in a picture of me'
         
       },
       11: {
         id: 11,
-        username: "agron",
+        username: "Trash",
         authoredPlaylists: [1, 3],
-        img_url: 'will put in a picture of agron'
+        img_url: 'will put in a picture of trash'
         
       },
     }
@@ -76,27 +75,17 @@
     artists: {
       11: {
         id: 11,
-        name: "Taylor Swift",
-        img_url: 'will put in a picture of Taylor'
+        name: "Bby Mutha",
+        img_url: 'will put in a picture of bby mutha'
         
       },
       11: {
         id: 11,
-        name: "Ed Sheeran",
+        name: "Lana Del Rey",
         authoredPlaylists: [1, 3],
-        img_url: 'will put in a picture of Ed'
+        img_url: 'will put in a picture of lana'
         
       },
-    }
-  },
-  
-  //notice current_song is not in entities b/c should be available at all times on any page
-  current_song: {
-    1: {
-      id: 13,
-      title: 'Humble',
-      artist_id: 8,
-      length: 3:45
     }
   },
 
@@ -107,5 +96,4 @@
     login: ["Incorrect username/password combination"],
     chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 25 }
-}
+  session: { currentUserId: 25 } 
