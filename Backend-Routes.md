@@ -36,6 +36,6 @@
 * `GET /api/artist_id/album_id/song_id` - returns a song of an album of an artist
 
 ## `follows`
-* `GET /api/follows` - returns all follows
+* `GET /api/follows` - returns all follows for current user
 * `POST /api/follows` - create a new follow for playlist/artist/user
 * `DELETE /api/follows/:id` - delete follow for playlist/artist/user
