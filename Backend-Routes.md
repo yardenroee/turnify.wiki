@@ -33,7 +33,7 @@
 * `GET /api/artists` - returns relevant artist (filtered by data/params)
 * `GET /api/artists/:id` - returns a single artist
 * `GET /api/artist_id/album_id` - returns an album of an artist
-* `GET /api/artist_id/album_id/song_id` - returns a song of an album of an artist
+
 
 ## `follows`
 * `GET /api/follows` - returns all follows for current user
