@@ -7,7 +7,6 @@
 | username     | string       | not null, indexed      |
 | password_digest     | string       | not null    |
 | session_token     | string       | not null, indexed, unique      |
-| img_url     | string       |       |
 | created_at     | datetime       | not null     |
 | updated_at     | datetime       | not null     |
 
