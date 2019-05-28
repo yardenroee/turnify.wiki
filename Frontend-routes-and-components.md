@@ -1,4 +1,4 @@
-Our components are organized as follows:
+
 
 * `Root`
 * * `App`
@@ -8,7 +8,6 @@ Our components are organized as follows:
 * * * `MusicPlayer`
 * * * `NavBar`, `SideBar`, and `MusicPlayer` will only render if user is logged in
 
-The following routes, defined in `App`, will render components between `NavBar` and `MusicPlayer`.
 
 general
 
